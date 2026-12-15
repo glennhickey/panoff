@@ -1,0 +1,22 @@
+# The case-study guide panel. Every spacer here was checked against GRCh38
+# (GCA_000001405.15 no-alt, PanSN) with scan.py --pam NGG --max-mm 0: each has
+# exactly one perfect site, at the coordinate given, in the locus its name
+# claims. A fifth candidate taken from an earlier draft, CCR5
+# GTCAGTATCAATTCTGGAAG, had no site within 2 mismatches anywhere in the
+# genome in either orientation, so it was not a guide at all and is left out.
+#
+# BCL11A_1617 is the subject of the study and must stay first: panel[0] alone
+# fixes the search pattern and the spacer length for every engine. It is
+# sgRNA-1617 (SPY101), the guide in exagamglogene autotemcel, targeting the
+# BCL11A +58 erythroid enhancer. The rest are decoys, there so the panel is
+# not degenerate and the per-guide keying is exercised.
+#
+# id              spacer                 GRCh38 site (0-based, strand, PAM)
+BCL11A_1617	CTAACAGTTGCTTTTATCAC
+decoy_EMX1	GAGTCCGAGCAGAAGAAGAA
+decoy_VEGFA_a	GGGTGGGGGGAGTTTGCTCC
+decoy_VEGFA_b	GACCCCCTCCACCCCGCCTC
+#   BCL11A_1617    CTAACAGTTGCTTTTATCACAGG GRCh38#0#chr2:60495260 - AGG
+#   decoy_EMX1     GAGTCCGAGCAGAAGAAGAAGGG GRCh38#0#chr2:72933852 + GGG
+#   decoy_VEGFA_a  GGGTGGGGGGAGTTTGCTCCTGG GRCh38#0#chr6:43769553 - TGG
+#   decoy_VEGFA_b  GACCCCCTCCACCCCGCCTCCGG GRCh38#0#chr6:43770818 - CGG

@@ -1,0 +1,14 @@
+# The build context is only the code, the scripts and the small fixtures.
+# reproduce/ holds cluster drivers that nothing in the image runs, and the
+# measurement tables they wrote are not in the repository at all.
+.git
+reproduce
+smoke.out
+tools/cover_check/cover_check
+**/__pycache__
+**/*.pyc
+*.tsv
+*.fa
+*.fa.gz
+*.gbz
+!tests/data/*.gbz
